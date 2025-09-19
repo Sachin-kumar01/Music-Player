@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="css/styel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="outer">
+    <div id="image-box">
+        <img src="image/arjit.jpg" alt="" id="album">
+    </div>
+    <audio src="music/savanaayahai.mp3" id="audio"></audio>
+    <h2 id="title">Savan aaya hai</h2>
+    <h4 id="artist">Arjit Singh</h4>
+    <div>
+        <button id="left"><i class="fa-solid fa-backward"></i></button>
+        <button id="prevbtn" onclick="preSong()"><i class="fa-solid fa-backward-step"></i></button>
+        <button id="playbtn" onclick="pl()"><i class="fa-solid fa-play"></i></button>
+        <button id="pausebtn" onclick="pa()"><i class="fa-solid fa-pause"></i></button>
+        <button id="nextbtn" onclick="nextSong()"><i class="fa-solid fa-forward-step"></i></button>
+        <button id="right"><i class="fa-solid fa-forward"></i></i></button>
+    </div>
+    <div class="gif">
+      <img src="image/gif-unscreen.gif" alt="" id="imgbtn">
+    </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/js/all.min.js" integrity="sha512-6BTOlkauINO65nLhXhthZMtepgJSghyimIalb+crKRPhvhmsCdnIuGcVbR5/aQY2A+260iC1OPy1oCdB6pSSwQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
